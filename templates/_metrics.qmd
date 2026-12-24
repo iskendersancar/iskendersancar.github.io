@@ -5,7 +5,7 @@
 <a><span>h-index</span><b data-k="h_index">–</b></a>
 <a><span>i10-index</span><b data-k="i10_index">–</b></a>
 <a><span>Works</span><b data-k="works_count">–</b></a>
-<small>Live from OpenAlex</small>
+<small>Data provided by <a href="https://openalex.org/">OpenAlex</a></small>
 </div>
 <script>
 (async () => {
@@ -16,7 +16,7 @@
     if (!r.ok) return;
     const a = await r.json(), v = { ...a, ...a.summary_stats };
     box.querySelectorAll("b").forEach(b => b.textContent = (v[b.dataset.k] ?? 0).toLocaleString("en"));
-    box.querySelectorAll("a").forEach(l => l.href = a.id);
+    box.querySelectorAll(":scope > a, p > a").forEach(l => l.href = a.id);
     box.hidden = false;
   } catch { /* veri gelmezse rozetler gizli kalır */ }
 })();
