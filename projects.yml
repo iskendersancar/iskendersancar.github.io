@@ -1,7 +1,7 @@
-# PROJELERİN. Yeni proje için bir bloğu kopyala, doldur, kaydet.
-# path: satıra tıklanınca açılacak adres (projenin sayfası)
-# image: fon veren kurumun logosu. Dosyayı images/ içine koy.
-# Aşağıdaki iki kayıt ÖRNEKTİR.
+# YOUR PROJECTS. To add a project, copy a block, fill it in and save.
+# path: the address that opens when the row is clicked (the project's page)
+# image: the funder's logo. Put the file in images/.
+# Both entries below are SAMPLES.
 
 - path: https://example.org/
   image: images/favicon.svg

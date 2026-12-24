@@ -2,9 +2,9 @@
 title: "News"
 page-layout: full
 listing:
-  contents: "*/index.qmd"      # news/ altındaki her klasör bir haberdir
+  contents: "*/index.qmd"      # each folder in news/ is one news item
   type: default
-  categories: true             # Sağdaki kategori listesi
+  categories: true             # The category list on the right
   sort: "date desc"
   sort-ui: false
   filter-ui: [title, date]

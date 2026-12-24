@@ -1,45 +1,49 @@
-# Kişisel akademik site
+# Personal academic website
 
-Quarto ile yazıldı. R veya Python kodu gerekmez.
+Live site: https://iskendersancar.github.io
 
-## Hangi dosyayı düzenleyeceksin
+Built with [Quarto](https://quarto.org). No R or Python code is needed. For a step-by-step walkthrough of what to fill in, see [GUIDE.md](GUIDE.md).
 
-| Ne değişecek | Dosya |
+## Which file to edit
+
+| To change | Edit |
 |---|---|
-| Atıf rozetleri: ORCID numarası | `index.qmd` içindeki `orcid:` satırı |
-| Ana sayfa: unvan, kurum, tanıtım yazısı, fotoğraf, ikon adresleri | `index.qmd` |
-| Yayınlar (Research sayfası) | `publications.yml` |
-| Research sayfasının giriş yazısı | `research.qmd` |
-| Projeler | `projects.yml` |
-| Projects sayfasındaki Software bölümü | `projects.qmd` |
-| Haberler | `news/` içinde her haber için bir klasör ve içinde `index.qmd` |
-| CV | ETIS sayfasına gider. Adresi `_quarto.yml`, `index.qmd` ve `research.qmd` içinde |
-| Menü ve alt bardaki sosyal medya adresleri | `_quarto.yml` |
-| Renkler ve yazı tipleri | `theme.scss` |
+| Citation badges: ORCID iD | the `orcid:` line in `index.qmd` |
+| Home page: heading, affiliation, intro text, photo, icon links | `index.qmd` |
+| Publications (Research page) | `publications.yml` |
+| Intro and profile links on the Research page | `research.qmd` |
+| Projects | `projects.yml` |
+| Software section on the Projects page | `projects.qmd` |
+| News | `news/`, one folder per item with an `index.qmd` inside |
+| CV link (ETIS) | `_quarto.yml`, `index.qmd` and `research.qmd` |
+| Menu and social links in the footer | `_quarto.yml` |
+| Colours and fonts | `theme.scss` |
 
-`templates/` klasörüne dokunman gerekmez. `_site/` klasörünü Quarto üretir, elle değiştirme.
+You don't need to touch `templates/`. Quarto generates `_site/`, so don't edit it by hand.
 
-## RStudio ile çalışma
+## Working in RStudio
 
-İlk kurulum, bir kez:
+First-time setup:
 
-1. [Git](https://git-scm.com/downloads) ve [Quarto](https://quarto.org/docs/get-started/) kur.
-2. RStudio: File → New Project → Version Control → Git. Adres: `https://github.com/iskendersancar/iskendersancar.github.io`
-3. Sağ üstteki Git sekmesinde dal adının `master` olduğunu kontrol et.
+1. Install [Git](https://git-scm.com/downloads) and [Quarto](https://quarto.org/docs/get-started/).
+2. In RStudio: File → New Project → Version Control → Git. Address: `https://github.com/iskendersancar/iskendersancar.github.io`
+3. In the Git tab at the top right, check that the branch is `master`.
 
-Her çalışmada:
+Each time you work:
 
-1. **Pull**: GitHub'daki son hali bilgisayarına indirir.
-2. Dosyayı düzenle, kaydet. Terminal sekmesinde `quarto preview` ile sonucu gör.
-3. **Commit**: değiştirdiğin dosyaları işaretle, kısa bir not yaz.
-4. **Push**: değişikliği GitHub'a gönderir. Site birkaç dakika içinde kendiliğinden güncellenir.
+1. **Pull** brings the latest version from GitHub to your computer.
+2. Edit a file and save it. Run `quarto preview` in the Terminal tab to see the result.
+3. **Commit**: tick the files you changed and write a short note.
+4. **Push** sends your changes to GitHub. The site updates by itself within a few minutes.
 
-## Renkler
+## Publishing
 
-ETAG: mor `#6638B6`, koyu mavi `#06357A`, sarı `#FFE97E`. Kaynak: [Brandfetch](https://brandfetch.com/etag.ee), ETAG'ın kendi rehberi değil.
+Every change to `master` is built and published by `.github/workflows/publish.yml`. In the repository's **Settings → Pages**, **Source** must be set to **GitHub Actions**.
 
-## Yayınlama
+## Colours
 
-`master` dalına giren her değişiklikte `.github/workflows/publish.yml` siteyi derler ve yayınlar. GitHub'da bir kez **Settings → Pages → Source: GitHub Actions** seçilmelidir.
+ETAG purple `#6638B6`, dark blue `#06357A` and yellow `#FFE97E`. Source: [Brandfetch](https://brandfetch.com/etag.ee), not ETAG's own guidelines.
 
-Yazı tipleri (Petrona, Raleway) ve ikon yazı tipi (Academicons) SIL Open Font License ile dağıtılır. Bilgiler `fonts/` içindedir. R ve Quarto logoları Simple Icons setindendir (CC0).
+## Licences
+
+The text fonts (Petrona, Raleway) and the icon font (Academicons) are under the SIL Open Font License. Details are in `fonts/`. The R and Quarto logos come from Simple Icons (CC0).

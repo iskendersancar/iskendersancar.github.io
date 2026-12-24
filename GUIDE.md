@@ -1,0 +1,141 @@
+# Guide to updating the site
+
+Site: https://iskendersancar.github.io
+Files: https://github.com/iskendersancar/iskendersancar.github.io (`master` branch)
+
+## Set up RStudio once
+
+1. Install [Git](https://git-scm.com/downloads) and [Quarto](https://quarto.org/docs/get-started/), then restart RStudio.
+2. Choose **File → New Project → Version Control → Git** and paste this address: `https://github.com/iskendersancar/iskendersancar.github.io`
+3. In the **Git** tab, check that the branch is `master`. If it says `quarto-site`, click it and choose `master`.
+
+## Every time you update
+
+1. In the **Git** tab, press **Pull**.
+2. Edit the file and save it.
+3. Type `quarto preview` in the **Terminal** tab to see the result in your browser. Press Ctrl+C to stop it.
+4. Press **Commit**, tick the files, write a short note and press **Commit** again.
+5. Press **Push**. The site updates by itself within a few minutes.
+
+Everything you push to `master` appears on the public site.
+
+## What to update, most important first
+
+### Step 1. Your ORCID iD: `index.qmd`
+
+The citation badges stay hidden on the site until this line is filled in.
+
+```yaml
+orcid: "0000-0000-0000-0000"
+```
+
+Keep the hyphens. The numbers come from the publications linked to your ORCID iD in OpenAlex. If the badges don't appear, OpenAlex doesn't have a profile that matches your ORCID iD yet.
+
+### Step 2. Your profile links: three files
+
+GitHub and the CV are ready. The other links go to each service's general home page for now. Change the address in every file where it appears.
+
+| Profile | `index.qmd` (home page icons) | `_quarto.yml` (footer) | `research.qmd` |
+|---|---|---|---|
+| Bluesky, Substack, YouTube, Instagram, LinkedIn | yes | yes | no |
+| Google Scholar, ResearchGate, ORCID | yes | yes | yes |
+
+In `index.qmd`, change the `href:` line:
+
+```yaml
+    - text: '<i class="bi bi-linkedin"></i>'
+      aria-label: LinkedIn
+      href: https://www.linkedin.com/in/YOUR-USERNAME
+```
+
+In `_quarto.yml`, change the address inside the quotation marks:
+
+```html
+<a href="https://www.linkedin.com/in/YOUR-USERNAME" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+```
+
+If you don't use a service, delete its three lines in `index.qmd` and its one line in `_quarto.yml`.
+
+### Step 3. Your publications: `publications.yml`
+
+The seven entries there are samples. Replace them all with your own.
+
+```yaml
+- type: article
+  title: "Title of the article"
+  author: "Sancar, I. V., & Surname, A."
+  year: "2026"
+  venue: "Journal name"
+  number: "12(3), 45–67"
+  view: "https://doi.org/..."
+  pdf: "https://..."
+  code: "https://..."
+```
+
+- `type` decides which heading the entry goes under: `article`, `conference`, `review`, `working`, `commentary` or `chapter`.
+- Always write your name as `Sancar, I. V.`, because the yellow highlight looks for exactly that.
+- Delete any of the `number`, `view`, `pdf` and `code` lines you don't need.
+- Entries appear in the order they have in the file, so put the newest first.
+- If you have nothing of a certain type, open `research.qmd` and delete that heading and the two lines below it that start with `:::`. Near the top of the same file, also delete the four lines for that type, starting with `- id:`.
+
+### Step 4. Your projects: `projects.yml`
+
+Both entries are samples.
+
+```yaml
+- path: https://the-project-page
+  image: images/funder-logo.png
+  title: "Name of the project"
+  author: "Sancar, I. V. (PI)"
+  subtitle: "Funder"
+  description: "The aim of the project in one sentence."
+  funding: "€100,000"
+  started: "2026"
+  ended: "2028"
+```
+
+Put the logo in the `images/` folder. The Software section at the bottom of the page is in `projects.qmd`.
+
+### Step 5. News: `news/`
+
+The folders `news/sample-paper` and `news/sample-talk` are samples, so delete both. For a new item, create a folder in `news/` (for example `news/2027-01-new-paper`) and put an `index.qmd` file in it:
+
+```yaml
+---
+title: "Title of the item"
+description: "One or two sentences for the card."
+date: 2027-01-15
+categories: [paper]
+image: picture.png
+image-alt: "What the picture shows"
+---
+
+The full text of the item.
+```
+
+Put the picture in the same folder. The item appears on the News page and the home page by itself.
+
+### Step 6. Review the texts
+
+These two texts are drafts. Replace them with your own words.
+
+- `index.qmd`: the intro on the home page (the paragraph under `::: {#intro}`).
+- `research.qmd`: the `description:` line at the top.
+
+## Where things are
+
+| What | File |
+|---|---|
+| Home page heading and the affiliation line below it | `index.qmd`, `title:` and `subtitle:` |
+| Photo | `images/profile.jpg` |
+| CV address (ETIS) | `index.qmd`, `_quarto.yml`, `research.qmd` |
+| Menu and footer | `_quarto.yml` |
+| Colours and fonts | `theme.scss` |
+
+## If something goes wrong
+
+- **The site did not update.** Look at the [Actions page](https://github.com/iskendersancar/iskendersancar.github.io/actions). A green tick on the top "Publish site" row means it was published, so refresh your browser. Red usually means there is a typing error in one of the files.
+- **The most common error** is shifted spaces or an unclosed quotation mark in a `.yml` file. Keep the spaces at the start of each line as they are in the examples.
+- **The push was rejected.** Press **Pull** first, then **Push** again.
+- **The site looks broken after a push.** Check that **Source** is set to **GitHub Actions** in [the Pages settings](https://github.com/iskendersancar/iskendersancar.github.io/settings/pages).
+- **GitHub asks for a password.** It needs a token instead. In the R console, create one with `usethis::create_github_token()` and save it with `gitcreds::gitcreds_set()`. If the packages are missing, run `install.packages(c("usethis", "gitcreds"))` first.

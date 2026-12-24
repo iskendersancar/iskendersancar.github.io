@@ -1,11 +1,11 @@
-# YAYIN LİSTEN. research.qmd sayfası bu dosyayı okur.
-# Yeni yayın eklemek için bir bloğu kopyala, doldur, kaydet.
+# YOUR PUBLICATIONS. The research.qmd page reads this file.
+# To add a publication, copy a block, fill it in and save.
 #
 # type:      article | conference | review | working | commentary | chapter
-#            (sayfada hangi başlığın altına gireceğini belirler)
-# view, pdf, code: bağlantılar. Olmayanı sil, düğmesi görünmez.
+#            (decides which heading the entry goes under)
+# view, pdf, code: links. Delete the ones you don't have and their button disappears.
 #
-# Aşağıdaki kayıtların hepsi ÖRNEKTİR, gerçek yayın değildir.
+# All entries below are SAMPLES, not real publications.
 
 - type: article
   title: "Sample entry: title of a journal article"

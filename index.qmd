@@ -4,14 +4,14 @@ subtitle: |
   \[Postdoctoral Researcher\] [at]{.at} \{[Tartu Ülikool](https://ut.ee/en)\} + ([Centre for Educational Technology](https://haridus.ut.ee/en/node/142449))
 pagetitle: "Iskender Volkan SANCAR"
 page-layout: full
-orcid: ""                  # ORCID numaranı yaz (0000-0000-0000-0000). Boşken atıf rozetleri gizli kalır
+orcid: ""                  # Your ORCID iD (0000-0000-0000-0000). The citation badges stay hidden while this is empty
 image: images/profile.jpg
 image-alt: "Black and white portrait of Iskender Volkan SANCAR, with a faint funnel plot and forest plot over it"
 about:
-  template: solana          # Quarto'nun hazır şablonu: metin solda, görsel sağda
+  template: solana          # A built-in Quarto template: text on the left, image on the right
   id: intro
   image-shape: round
-  links:                    # href adreslerini kendi profillerinle DEĞİŞTİR
+  links:                    # REPLACE the href addresses with your own profiles
     - text: '<i class="ai ai-cv"></i>'
       aria-label: CV
       href: https://www.etis.ee/CV/iskender/eng/

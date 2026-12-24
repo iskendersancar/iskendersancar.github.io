@@ -1,10 +1,10 @@
 /*-- scss:defaults --*/
 
-// RENKLER. Sitenin bütün renkleri burada.
-$etag-purple: #6638B6;  // ETAG, mor: alt bar, vurgular
-$etag-navy:   #06357A;  // ETAG, koyu mavi: başlıklar, bağlantılar
-$etag-yellow: #FFE97E;  // ETAG, sarı: isminin altındaki işaret
-$ink:         #333333;  // Metin
+// COLOURS. All of the site's colours are here.
+$etag-purple: #6638B6;  // ETAG purple: footer, accents
+$etag-navy:   #06357A;  // ETAG dark blue: headings, links
+$etag-yellow: #FFE97E;  // ETAG yellow: the highlight on your name
+$ink:         #333333;  // Text
 $grey:        #666666;
 $line:        #D5D0DE;
 
@@ -22,7 +22,7 @@ $footer-fg: #ffffff;
 $code-bg: #f5f2fa;
 $code-color: $etag-navy;
 
-// YAZI TİPLERİ. Başlıklar Petrona, metin Raleway.
+// FONTS. Headings in Petrona, text in Raleway.
 $font-family-sans-serif: "Raleway", "Segoe UI", Arial, sans-serif;
 $headings-font-family: "Petrona", Georgia, serif;
 $headings-font-weight: 500;
@@ -58,7 +58,7 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
 a:focus-visible { outline: 3px solid $etag-purple; outline-offset: 3px; }
 ::selection { background: $etag-yellow; color: $etag-navy; }
 
-// Üst menü
+// Top menu
 .navbar { padding-block: 1.1rem; }
 #quarto-header.fixed-top { border: 0; }
 .navbar-container, .nav-footer > div { padding-inline: 0; }
@@ -67,14 +67,14 @@ a:focus-visible { outline: 3px solid $etag-purple; outline-offset: 3px; }
 .navbar .nav-link { font-weight: 550; margin-left: 1.1rem; padding-inline: 0 !important; }
 .navbar .nav-link.active .menu-text { box-shadow: 0 2px 0 $etag-purple; padding-bottom: 3px; }
 
-// Sayfa başlıkları
+// Page titles
 #title-block-header { margin-block: 2.5rem 2.5rem; }
 #title-block-header .title { font-size: 2.9rem; line-height: 1.08; letter-spacing: -0.01em; }
 #title-block-header .subtitle { color: $grey; font-size: 1.15rem; font-weight: 450; margin-top: 0.6rem; }
 h2, .h2 { font-size: 1.75rem; border: 0; margin-top: 3rem; padding: 0; }
 h3, .h3 { font-size: 1.3rem; }
 
-// Alt bar
+// Footer
 .nav-footer {
   border: 0; margin-top: 4rem; min-height: 0 !important; padding: 1.8rem 1rem !important;
   font-size: 0.95rem; line-height: 1.9;
@@ -95,10 +95,10 @@ h3, .h3 { font-size: 1.3rem; }
   img { height: 1.5rem; width: auto; margin: 0; }
 }
 
-// Ana sayfadaki kalın mor "at"
+// The bold purple "at" on the home page
 .at { color: $etag-purple; font-weight: 800; }
 
-// Ana sayfa girişi
+// Home page intro
 .quarto-about-solana {
   padding-block: 2rem 1rem;
   .about-entity { display: flex; align-items: center; justify-content: space-between; gap: 4rem; }
@@ -106,7 +106,7 @@ h3, .h3 { font-size: 1.3rem; }
   #title-block-header { margin: 0 0 1.4rem !important; }
   #title-block-header .title { font-size: 3rem; white-space: nowrap; }
   #title-block-header .subtitle { font-size: 1.05rem; text-wrap: balance; @media (min-width: 1200px) { white-space: nowrap; } }
-  .subtitle a, .subtitle a:hover { color: inherit; font-weight: inherit; text-decoration: none; }   // Bağlantı olduğu belli olmasın
+  .subtitle a, .subtitle a:hover { color: inherit; font-weight: inherit; text-decoration: none; }   // Links look like plain text on purpose
   .about-contents { font-size: 1.12rem; max-width: 34rem; margin: 0; }
   .about-links { order: 2; display: flex; flex-wrap: wrap; gap: 0.5rem !important; margin-top: 0.6rem; }
   .about-entity .about-links .about-link {
@@ -117,7 +117,7 @@ h3, .h3 { font-size: 1.3rem; }
   .about-image { width: 24rem !important; height: 24rem !important; max-width: 42%; object-fit: contain; aspect-ratio: 1; margin: 0; }
 }
 
-// Atıf rozetleri
+// Citation badges
 .metrics {
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 1.3rem 0 0.4rem;
   &[hidden] { display: none; }
@@ -125,10 +125,10 @@ h3, .h3 { font-size: 1.3rem; }
   span { padding: 0 0.6rem; color: $etag-purple; font-weight: 600; }
   b { padding: 0 0.6rem; background: $etag-purple; color: #fff; }
   small { color: $grey; }
-  small a, small a:hover { display: inline; font-weight: inherit; line-height: inherit; border: 0; color: inherit; font-size: inherit; }   // Bağlantı olduğu belli olmasın
+  small a, small a:hover { display: inline; font-weight: inherit; line-height: inherit; border: 0; color: inherit; font-size: inherit; }   // Links look like plain text on purpose
 }
 
-// Düğmeler (View, PDF, Cite)
+// Buttons (View, PDF, Cite)
 .buttons {
   display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.7rem 0 0 !important;
   a, button {
@@ -139,7 +139,7 @@ h3, .h3 { font-size: 1.3rem; }
   a:hover, button:hover { background: $etag-purple; color: #fff; }
 }
 
-// Yayın listesi
+// Publication list
 .quarto-listing-container-custom { margin-bottom: 0; }
 .pub {
   display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); margin-bottom: 1.8rem;
@@ -152,18 +152,18 @@ mark { background: linear-gradient(transparent 55%, $etag-yellow 55%); color: in
 .more { font-weight: 600; }
 .profiles p { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 0 0 3rem; font-weight: 600; }
 
-// İçindekiler ve kategoriler
+// Table of contents and categories
 #TOC a, .quarto-listing-category .category { color: $grey !important; border-left: 2px solid $line; }
 #TOC a.active, .quarto-listing-category .category.active { color: $etag-purple !important; border-left-color: $etag-purple !important; }
 .quarto-listing-category .category { padding: 0.2rem 0 0.2rem 0.75rem; cursor: pointer; }
 
-// Haber kartları
+// News cards
 .quarto-listing-default .quarto-post {
   position: relative; border: 1px solid $line !important; border-radius: 4px; padding: 1.25rem 1.5rem !important; margin: 0 0 1.25rem;
   &:hover { border-color: $etag-purple !important; }
   .listing-title { font-size: 1.35rem; margin: 0 0 0.4rem; }
   .listing-title a { color: $etag-navy; text-decoration: none; }
-  .listing-title a::after { content: ""; position: absolute; inset: 0; }   // Kartın tamamı tıklanır
+  .listing-title a::after { content: ""; position: absolute; inset: 0; }   // The whole card is clickable
   .listing-description a, .metadata a { color: inherit; text-decoration: none; }
   .metadata { color: $grey; }
   .thumbnail { align-self: center; }
@@ -172,7 +172,7 @@ mark { background: linear-gradient(transparent 55%, $etag-yellow 55%); color: in
   .listing-category { color: $etag-purple; border-color: $line; }
 }
 
-// Proje tablosu (dar ekranda yana kayar)
+// Project table (scrolls sideways on narrow screens)
 #listing-funded { overflow-x: auto; table { min-width: 52rem; } }
 .quarto-listing-table {
   th { color: $grey; font-weight: 600; a { color: inherit; text-decoration: none; } }
@@ -181,7 +181,7 @@ mark { background: linear-gradient(transparent 55%, $etag-yellow 55%); color: in
   img { height: 36px; width: auto; }
 }
 
-// CV: yıl solda, bilgi sağda
+// Definition lists: term on the left, details on the right
 dl { display: grid; grid-template-columns: 9rem minmax(0, 1fr); }
 dt { font-weight: 500; color: $etag-purple; }
 dd { margin-bottom: 0.8rem; p { margin: 0; } }

@@ -4,7 +4,7 @@ description: "I study how research is done, checked and shared, and what changes
 toc: true
 toc-location: left
 toc-title: Contents
-listing:                    # Yayınlar publications.yml dosyasından gelir, burayı değiştirmen gerekmez
+listing:                    # Publications come from publications.yml, so you don't need to change this part
   - id: article
     contents: publications.yml
     template: templates/publications.ejs

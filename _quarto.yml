@@ -1,7 +1,10 @@
-# Sitenin tek ayar dosyası: menü, alt bar, tema.
+# The site's only settings file: menu, footer, theme.
 project:
   type: website
   output-dir: _site
+  render:                 # GUIDE.md is for you, not a page on the site
+    - "*.qmd"
+    - "news/**/*.qmd"
 
 website:
   title: "Iskender Volkan SANCAR"
@@ -10,7 +13,7 @@ website:
   favicon: images/favicon.svg
   search: false
   open-graph: true
-  navbar:                 # Üst menü. Yeni sayfa eklemek için buraya bir satır ekle.
+  navbar:                 # Top menu. Add an entry here for each new page.
     right:
       - text: Research
         href: research.qmd
@@ -20,7 +23,7 @@ website:
         href: news/index.qmd
       - text: CV
         href: https://www.etis.ee/CV/iskender/eng/
-  page-footer:            # Alt bar. href="..." içindeki adresleri kendi profillerinle DEĞİŞTİR.
+  page-footer:            # Footer. REPLACE the addresses in href="..." with your own profiles.
     center: |
       <div class="social">
       <a href="https://www.etis.ee/CV/iskender/eng/" aria-label="CV"><i class="ai ai-cv"></i></a>
@@ -40,8 +43,8 @@ website:
 
 format:
   html:
-    theme: [default, theme.scss]   # Bütün görünüm theme.scss içinde
+    theme: [default, theme.scss]   # The whole look is in theme.scss
     toc: false
     anchor-sections: false
     link-external-newwindow: true
-    html-math-method: plain       # Formül kullanacaksan bu satırı sil
+    html-math-method: plain       # Delete this line if you use formulas

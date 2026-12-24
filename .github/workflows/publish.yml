@@ -1,4 +1,4 @@
-# master dalına her push'ta siteyi derler ve GitHub Pages'e yayınlar.
+# Builds the site and publishes it to GitHub Pages on every push to master.
 name: Publish site
 on:
   push:

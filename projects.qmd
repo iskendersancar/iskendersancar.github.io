@@ -4,7 +4,7 @@ subtitle: "Funded projects and research software"
 page-layout: full
 listing:
   id: funded
-  contents: projects.yml        # Projeleri bu dosyaya ekle
+  contents: projects.yml        # Add your projects in this file
   type: table
   sort: "started desc"
   sort-ui: false
