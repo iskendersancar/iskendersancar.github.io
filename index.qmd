@@ -1,8 +1,9 @@
 ---
 title: "Iskender Volkan SANCAR"
-subtitle: "[Your position], [your institution]"   # DEĞİŞTİR
+subtitle: "Ph.D. | EdTech | MetaScience"
 pagetitle: "Iskender Volkan SANCAR"
 page-layout: full
+orcid: ""                  # ORCID numaranı yaz (0000-0000-0000-0000). Boşken atıf rozetleri gizli kalır
 image: images/profile.jpg
 image-alt: "Black and white portrait of Iskender Volkan SANCAR, with a faint funnel plot and forest plot over it"
 about:
@@ -52,6 +53,8 @@ listing:
 
 ::: {#intro}
 I work across meta-science, AI ethics, educational technology and the use of AI in research. I am interested in how research is done, checked and shared, and in what changes when AI becomes part of that work.
+
+{{< include templates/_metrics.qmd >}}
 :::
 
 ## Latest news

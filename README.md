@@ -6,6 +6,7 @@ Quarto ile yazıldı. R veya Python kodu gerekmez.
 
 | Ne değişecek | Dosya |
 |---|---|
+| Atıf rozetleri: ORCID numarası | `index.qmd` içindeki `orcid:` satırı |
 | Ana sayfa: unvan, kurum, tanıtım yazısı, fotoğraf, ikon adresleri | `index.qmd` |
 | Yayınlar (Research sayfası) | `publications.yml` |
 | Research sayfasının giriş yazısı | `research.qmd` |

@@ -1,0 +1,24 @@
+```{=html}
+<!-- Atıf rozetleri. Sayılar sayfa her açıldığında OpenAlex'ten gelir (openalex.org). -->
+<div class="metrics" data-orcid="{{< meta orcid >}}" hidden>
+<a><span>Citations</span><b data-k="cited_by_count">–</b></a>
+<a><span>h-index</span><b data-k="h_index">–</b></a>
+<a><span>i10-index</span><b data-k="i10_index">–</b></a>
+<a><span>Works</span><b data-k="works_count">–</b></a>
+<small>Live from OpenAlex</small>
+</div>
+<script>
+(async () => {
+  const box = document.querySelector(".metrics"), orcid = box.dataset.orcid.trim();
+  if (!/^(\d{4}-){3}\d{3}[\dX]$/.test(orcid)) return;
+  try {
+    const r = await fetch("https://api.openalex.org/authors/orcid:" + orcid + "?select=id,works_count,cited_by_count,summary_stats");
+    if (!r.ok) return;
+    const a = await r.json(), v = { ...a, ...a.summary_stats };
+    box.querySelectorAll("b").forEach(b => b.textContent = (v[b.dataset.k] ?? 0).toLocaleString("en"));
+    box.querySelectorAll("a").forEach(l => l.href = a.id);
+    box.hidden = false;
+  } catch { /* veri gelmezse rozetler gizli kalır */ }
+})();
+</script>
+```
