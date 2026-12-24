@@ -142,7 +142,7 @@ These two texts are drafts. Replace them with your own words.
 
 ## If something goes wrong
 
-- **The site did not update.** Look at the [Actions page](https://github.com/iskendersancar/iskendersancar.github.io/actions). A green tick on the top "Publish site" row means it was published, so refresh your browser. Red usually means there is a typing error in one of the files.
+- **The site did not update.** Look at the [Actions page](https://github.com/iskendersancar/iskendersancar.github.io/actions). A green tick on the top "Publish site" row means it was published, so refresh your browser. Red means it failed. Open the row: if **build** is red, there is usually a typing error in one of the files. If only **deploy** is red, press **Re-run jobs → Re-run failed jobs**.
 - **The most common error** is shifted spaces or an unclosed quotation mark in a `.yml` file. Keep the spaces at the start of each line as they are in the examples.
 - **The push was rejected.** Press **Pull** first, then **Push** again.
 - **The site looks broken after a push.** Check that **Source** is set to **GitHub Actions** in [the Pages settings](https://github.com/iskendersancar/iskendersancar.github.io/settings/pages).
