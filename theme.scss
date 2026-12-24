@@ -95,9 +95,8 @@ h3, .h3 { font-size: 1.3rem; }
   img { height: 1.5rem; width: auto; margin: 0; }
 }
 
-// Ana sayfadaki süslü @ işareti
-@font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 900; font-display: swap; src: url("fonts/bodoni-moda-latin-wght-italic.woff2") format("woff2"); }
-.at { font: italic 500 1.75em/1 "Bodoni Moda", Georgia, serif; color: $etag-purple; vertical-align: -0.08em; margin-inline: 0.06em; }
+// Ana sayfadaki kalın mor "at"
+.at { color: $etag-purple; font-weight: 800; }
 
 // Ana sayfa girişi
 .quarto-about-solana {
