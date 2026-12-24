@@ -1,0 +1,26 @@
+---
+title: "How this site is built"
+description: "A plain-text website made with Quarto, with no database and no page builder."
+date: 2026-12-24
+categories: [website]
+image: ../../images/hero.svg
+image-alt: ""
+---
+
+This site is a folder of text files. [Quarto](https://quarto.org) turns each `.qmd` file into a page, and GitHub publishes the result.
+
+## Adding a news item
+
+Each item is a folder with an `index.qmd` file inside. The top of the file holds the title, date, categories and a short description. The rest is Markdown.
+
+```yaml
+---
+title: "Title of the item"
+description: "The lines that appear on the card."
+date: 2026-12-24
+categories: [paper]
+image: picture.png
+---
+```
+
+The [News](../index.qmd) page and the home page pick up new items on their own.

@@ -1,0 +1,24 @@
+# PROJELERİN. Yeni proje için bir bloğu kopyala, doldur, kaydet.
+# path: satıra tıklanınca açılacak adres (projenin sayfası)
+# image: fon veren kurumun logosu. Dosyayı images/ içine koy.
+# Aşağıdaki iki kayıt ÖRNEKTİR.
+
+- path: https://example.org/
+  image: images/favicon.svg
+  title: "Sample project one"
+  author: "Sancar, I. V. (PI)"
+  subtitle: "Funder name"
+  description: "One sentence on the aim of the project."
+  funding: "€0"
+  started: "2026"
+  ended: "2028"
+
+- path: https://example.org/
+  image: images/favicon.svg
+  title: "Sample project two"
+  author: "Coauthor, A. (PI), Sancar, I. V."
+  subtitle: "Funder name"
+  description: "One sentence on the aim of the project."
+  funding: "€0"
+  started: "2024"
+  ended: "2026"

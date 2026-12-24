@@ -1,20 +1,75 @@
 ---
 title: "Research"
-subtitle: "How research is done, checked and shared, and where AI fits in."
+description: "I study how research is done, checked and shared, and what changes when AI becomes part of that work. My work spans meta-science, AI ethics, educational technology and the use of AI in research."
+toc: true
+toc-location: left
+toc-title: Contents
+listing:                    # Yayınlar publications.yml dosyasından gelir, burayı değiştirmen gerekmez
+  - id: highlights
+    contents: publications.yml
+    template: templates/highlights.ejs
+    include: { highlight: "yes" }
+  - id: article
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "article" }
+  - id: conference
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "conference" }
+  - id: review
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "review" }
+  - id: working
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "working" }
+  - id: commentary
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "commentary" }
+  - id: chapter
+    contents: publications.yml
+    template: templates/publications.ejs
+    include: { type: "chapter" }
 ---
 
-## Meta-science
+## Highlights
 
-[Two or three sentences: the question you study, why it matters, and one result or ongoing study.]
+::: {#highlights}
+:::
 
-## AI ethics and research integrity
+::: {.profiles}
+[View my full CV](cv.qmd) [Google Scholar](https://scholar.google.com/) [ORCID](https://orcid.org/) [ResearchGate](https://www.researchgate.net/)
+:::
 
-[Two or three sentences on this line of work.]
+## Peer-reviewed journal articles
 
-## Educational technology
+::: {#article}
+:::
 
-[Two or three sentences on this line of work.]
+## Conference proceedings
 
-## Software
+::: {#conference}
+:::
 
-**[research-skills](https://github.com/iskendersancar/claude-research-skills)** is a set of agent skills for open science, research integrity and responsible use of AI in research. It covers FAIR checks, citation verification, replication packages, preregistration, AI-use disclosure and pre-submission review.
+## Papers under review
+
+::: {#review}
+:::
+
+## Working papers
+
+::: {#working}
+:::
+
+## Commentary and analysis
+
+::: {#commentary}
+:::
+
+## Books and book chapters
+
+::: {#chapter}
+:::

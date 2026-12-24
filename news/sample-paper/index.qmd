@@ -1,0 +1,10 @@
+---
+title: "Sample news: a new paper is out"
+description: "Two or three lines that say what happened and why it matters. This text appears on the card."
+date: 2026-12-10
+categories: [paper, meta-science]
+image: ../../images/news-line.svg
+image-alt: ""
+---
+
+[The full text of the news item goes here.]

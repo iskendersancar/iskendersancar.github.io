@@ -1,33 +1,69 @@
-# YAYIN LİSTEN. Yeni yayın eklemek için bir bloğu kopyala, doldur, kaydet.
-# selected: "yes"  -> ana sayfada da görünür
-# Aşağıdaki dört kayıt ÖRNEKTİR, gerçek yayın değildir. Hepsini kendi yayınlarınla değiştir.
+# YAYIN LİSTEN. research.qmd sayfası bu dosyayı okur.
+# Yeni yayın eklemek için bir bloğu kopyala, doldur, kaydet.
+#
+# type:      article | conference | review | working | commentary | chapter
+#            (sayfada hangi başlığın altına gireceğini belirler)
+# highlight: "yes" olanlar sayfanın üstündeki kartlarda da görünür
+# view, pdf, code: bağlantılar. Olmayanı sil, düğmesi görünmez.
+#
+# Aşağıdaki kayıtların hepsi ÖRNEKTİR, gerçek yayın değildir.
 
-- title: "Sample entry: title of a journal article"
+- type: article
+  title: "Sample entry: title of a journal article"
   author: "Sancar, I. V., & Coauthor, A."
   year: "2026"
-  venue: "Journal name, 12(3), 45–67"
-  selected: "yes"
-  doi: "https://doi.org/"
+  venue: "Journal name"
+  number: "12(3), 45–67"
+  view: "https://doi.org/"
   pdf: "https://osf.io/"
+  code: "https://osf.io/"
+  highlight: "yes"
+  finding: "One or two sentences with the main finding of the paper, in plain words."
+  image: images/news-line.svg
 
-- title: "Sample entry: title of a preprint with a somewhat longer name that runs onto a second line"
+- type: article
+  title: "Sample entry: title of a second article with a somewhat longer name that runs onto another line"
   author: "Coauthor, B., Sancar, I. V., & Coauthor, C."
+  year: "2025"
+  venue: "Journal name"
+  number: "8, 101–120"
+  view: "https://doi.org/"
+  pdf: "https://osf.io/"
+  highlight: "yes"
+  finding: "One or two sentences with the main finding of this second paper."
+  image: images/news-bars.svg
+
+- type: conference
+  title: "Sample entry: title of a conference paper"
+  author: "Coauthor, A., & Sancar, I. V."
+  year: "2025"
+  venue: "Conference proceedings"
+  view: "https://doi.org/"
+
+- type: review
+  title: "Sample entry: title of a manuscript under review"
+  author: "Sancar, I. V."
   year: "2026"
   venue: "Preprint server"
-  selected: "yes"
-  doi: "https://doi.org/"
-  data: "https://osf.io/"
+  view: "https://osf.io/"
 
-- title: "Sample entry: title of a book chapter"
-  author: "Sancar, I. V."
-  year: "2025"
-  venue: "In Book title, Publisher"
-  selected: "yes"
-  doi: "https://doi.org/"
-
-- title: "Sample entry: title of a conference paper"
-  author: "Coauthor, A., & Sancar, I. V."
-  year: "2024"
-  venue: "Conference proceedings"
-  selected: "no"
+- type: working
+  title: "Sample entry: title of a working paper"
+  author: "Sancar, I. V., & Coauthor, C."
+  year: "2026"
+  venue: "Working paper"
   pdf: "https://osf.io/"
+
+- type: commentary
+  title: "Sample entry: title of a commentary"
+  author: "Sancar, I. V."
+  year: "2026"
+  venue: "Magazine or newspaper"
+  view: "https://doi.org/"
+
+- type: chapter
+  title: "Sample entry: title of a book chapter"
+  author: "Sancar, I. V."
+  year: "2024"
+  venue: "In Book title, Publisher"
+  view: "https://doi.org/"

@@ -1,0 +1,34 @@
+```{=html}
+<div class="highlights">
+<button type="button" class="arrow" data-step="-1" aria-label="Previous highlight"><i class="bi bi-chevron-left"></i></button>
+<div class="track" tabindex="0" aria-label="Highlighted publications">
+<% for (const p of items) { const url = p.view || p.pdf; %>
+<article>
+<div class="text">
+<p class="meta"><%= p.venue %>, <%= p.year %></p>
+<h3><a href="<%= url %>"><%= p.title %></a></h3>
+<p><%= p.finding %></p>
+<p class="buttons">
+<% if (p.view) { %><a href="<%= p.view %>"><i class="bi bi-box-arrow-up-right"></i> View</a><% } %>
+<% if (p.pdf) { %><a href="<%= p.pdf %>"><i class="bi bi-file-earmark-pdf"></i> PDF</a><% } %>
+</p>
+</div>
+<% if (p.image) { %><img src="<%= p.image %>" alt=""><% } %>
+</article>
+<% } %>
+</div>
+<button type="button" class="arrow" data-step="1" aria-label="Next highlight"><i class="bi bi-chevron-right"></i></button>
+</div>
+<script>
+document.querySelectorAll(".highlights").forEach(box => {
+  const track = box.querySelector(".track");
+  box.querySelectorAll(".arrow").forEach(b => b.addEventListener("click", () => {
+    const step = track.clientWidth, last = track.scrollWidth - step;
+    let to = track.scrollLeft + b.dataset.step * step;
+    if (to > last + 5) to = 0;
+    if (to < -5) to = last;
+    track.scrollTo({ left: to, behavior: "smooth" });
+  }));
+});
+</script>
+```

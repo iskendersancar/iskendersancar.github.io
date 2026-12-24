@@ -9,40 +9,45 @@ about:
   template: solana          # Quarto'nun hazır şablonu: metin solda, görsel sağda
   id: intro
   image-shape: round
-  links:
-    - text: GitHub
+  links:                    # href adreslerini kendi profillerinle DEĞİŞTİR
+    - text: '<i class="ai ai-cv"></i>'
+      aria-label: CV
+      href: cv.qmd
+    - text: '<i class="bi bi-github"></i>'
+      aria-label: GitHub
       href: https://github.com/iskendersancar
-    - text: ORCID
-      href: https://orcid.org/            # DEĞİŞTİR
-    - text: Google Scholar
-      href: https://scholar.google.com/   # DEĞİŞTİR
+    - text: '<i class="bi bi-bluesky"></i>'
+      aria-label: Bluesky
+      href: https://bsky.app/
+    - text: '<i class="bi bi-linkedin"></i>'
+      aria-label: LinkedIn
+      href: https://www.linkedin.com/
+    - text: '<i class="ai ai-google-scholar"></i>'
+      aria-label: Google Scholar
+      href: https://scholar.google.com/
+    - text: '<i class="ai ai-researchgate"></i>'
+      aria-label: ResearchGate
+      href: https://www.researchgate.net/
+    - text: '<i class="ai ai-orcid"></i>'
+      aria-label: ORCID
+      href: https://orcid.org/
 listing:
-  - id: selected
-    contents: publications.yml
-    template: publications.ejs
-    include:
-      selected: "yes"       # publications.yml içinde selected: "yes" olanlar
   - id: latest
-    contents: "notes/*/index.qmd"
+    contents: "news/*/index.qmd"
     type: default
     sort: "date desc"
     max-items: 3
-    fields: [date, title, description]
-    date-format: "D MMMM YYYY"
+    fields: [image, date, title, description]
+    date-format: "iso"
 ---
 
 ::: {#intro}
 I work across meta-science, AI ethics, educational technology and the use of AI in research. I am interested in how research is done, checked and shared, and in what changes when AI becomes part of that work.
 :::
 
-## Selected publications
-
-::: {#selected}
-:::
-
-[All publications](publications.qmd){.more}
-
-## Notes
+## Latest news
 
 ::: {#latest}
 :::
+
+[All news](news/index.qmd){.more}

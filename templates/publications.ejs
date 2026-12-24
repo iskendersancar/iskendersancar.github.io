@@ -1,0 +1,21 @@
+```{=html}
+<%
+// publications.yml kayıtlarını numaralı listeye çevirir. İsmin sarı ile işaretlenir.
+const me = "Sancar, I. V.";
+const links = [["view", "View", "box-arrow-up-right"], ["pdf", "PDF", "file-earmark-pdf"], ["code", "Code & Data", "github"]];
+items.forEach((p, i) => {
+  const id = "cite-" + p.type + "-" + i;
+%>
+<div class="pub">
+<div class="pub-n"><%= i + 1 %></div>
+<div>
+<p><%= p.author.replace(me, "<mark>" + me + "</mark>") %> (<%= p.year %>). <strong><%= p.title %></strong>. <em><%= p.venue %></em><%= p.number ? ", " + p.number : "" %>.</p>
+<p class="buttons">
+<% for (const [key, label, icon] of links) { if (p[key]) { %><a href="<%= p[key] %>"><i class="bi bi-<%= icon %>"></i> <%= label %></a>
+<% } } %><button type="button" popovertarget="<%= id %>"><i class="bi bi-quote"></i> Cite</button>
+</p>
+<div class="cite" id="<%= id %>" popover><%= p.author %> (<%= p.year %>). <%= p.title %>. <em><%= p.venue %></em><%= p.number ? ", " + p.number : "" %>.</div>
+</div>
+</div>
+<% }); %>
+```

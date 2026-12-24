@@ -1,0 +1,32 @@
+---
+title: "Projects"
+subtitle: "Funded projects and research software"
+page-layout: full
+listing:
+  id: funded
+  contents: projects.yml        # Projeleri bu dosyaya ekle
+  type: table
+  sort: "started desc"
+  sort-ui: false
+  filter-ui: false
+  fields: [image, title, author, subtitle, description, funding, started, ended]
+  image-height: 36px
+  field-display-names:
+    image: " "
+    title: "Title"
+    author: "Team"
+    subtitle: "Funder"
+    description: "Description"
+    funding: "Funding"
+    started: "Start"
+    ended: "End"
+---
+
+## Funded projects
+
+::: {#funded}
+:::
+
+## Software
+
+**[research-skills](https://github.com/iskendersancar/claude-research-skills)** is a set of agent skills for open science, research integrity and responsible use of AI in research. It covers FAIR checks, citation verification, replication packages, preregistration, AI-use disclosure and pre-submission review.

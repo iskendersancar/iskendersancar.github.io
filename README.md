@@ -1,44 +1,44 @@
 # Kişisel akademik site
 
-Quarto ile yazıldı. R veya Python gerekmez.
+Quarto ile yazıldı. R veya Python kodu gerekmez.
 
-## Bilgisayarında aç
+## Hangi dosyayı düzenleyeceksin
 
-1. [Quarto'yu kur](https://quarto.org/docs/get-started/).
-2. Terminalde bu klasöre gir ve `quarto preview` yaz. Site tarayıcıda açılır, dosyayı her kaydettiğinde yenilenir.
-
-## Hangi dosya ne yapar
-
-| Dosya | İçerik |
+| Ne değişecek | Dosya |
 |---|---|
-| `_quarto.yml` | Site adı, menü, alt bilgi |
-| `index.qmd` | Ana sayfa |
-| `research.qmd` | Araştırma alanları ve yazılım |
-| `publications.yml` | Yayın listesi. Yeni yayını buraya eklersin |
-| `publications.ejs` | Yayınların nasıl görüneceği |
-| `notes/` | Yazılar. Her yazı bir klasör ve içinde `index.qmd` |
-| `cv.qmd` | Özgeçmiş |
-| `theme.scss` | Renkler ve yazı tipleri |
+| Ana sayfa: unvan, kurum, tanıtım yazısı, fotoğraf, ikon adresleri | `index.qmd` |
+| Yayınlar (Research sayfası) | `publications.yml` |
+| Research sayfasının giriş yazısı | `research.qmd` |
+| Projeler | `projects.yml` |
+| Projects sayfasındaki Software bölümü | `projects.qmd` |
+| Haberler | `news/` içinde her haber için bir klasör ve içinde `index.qmd` |
+| CV | `cv.qmd` |
+| Menü ve alt bardaki sosyal medya adresleri | `_quarto.yml` |
+| Renkler ve yazı tipleri | `theme.scss` |
 
-## Önce bunları değiştir
+`templates/` klasörüne dokunman gerekmez. `_site/` klasörünü Quarto üretir, elle değiştirme.
 
-- `index.qmd`: unvan, kurum, ORCID ve Google Scholar adresleri. Fotoğraf için `images/profile.jpg` koy ve `image:` ile `image-alt:` satırlarını değiştir.
-- `_quarto.yml`: alt bilgideki ORCID ve Google Scholar adresleri.
-- `publications.yml`: dört örnek kaydın yerine kendi yayınların.
-- `research.qmd` ve `cv.qmd`: köşeli parantez içindeki yerler.
+## RStudio ile çalışma
+
+İlk kurulum, bir kez:
+
+1. [Git](https://git-scm.com/downloads) ve [Quarto](https://quarto.org/docs/get-started/) kur.
+2. RStudio: File → New Project → Version Control → Git. Adres: `https://github.com/iskendersancar/iskendersancar.github.io`
+3. Sağ üstteki Git sekmesinde dal adına tıkla ve `quarto-site` seç.
+
+Her çalışmada:
+
+1. **Pull**: GitHub'daki son hali bilgisayarına indirir.
+2. Dosyayı düzenle, kaydet. Terminal sekmesinde `quarto preview` ile sonucu gör.
+3. **Commit**: değiştirdiğin dosyaları işaretle, kısa bir not yaz.
+4. **Push**: değişikliği GitHub'a gönderir.
 
 ## Renkler
 
-| Renk | Kod | Kaynak |
-|---|---|---|
-| Ana mavi | `#2C5697` | [Tartu Ülikool stil rehberi](https://sisu.ut.ee/cvi/en/varvid/pohivarvid/) |
-| Koyu mavi | `#1B365D` | Tartu Ülikool stil rehberi |
-| Açık mavi | `#96C8E6` | Tartu Ülikool stil rehberi |
-| Mor | `#6638B6` | [ETAG, Brandfetch kaydı](https://brandfetch.com/etag.ee) |
-| Sarı | `#FFE97E` | ETAG, Brandfetch kaydı |
+ETAG: mor `#6638B6`, koyu mavi `#06357A`, sarı `#FFE97E`. Kaynak: [Brandfetch](https://brandfetch.com/etag.ee), ETAG'ın kendi rehberi değil.
 
-## Yayınla
+## Yayınlama
 
-`.github/workflows/publish.yml` her push'ta siteyi derler ve yayınlar. GitHub'da bir kez **Settings → Pages → Source: GitHub Actions** seçilmelidir.
+`master` dalına giren her değişiklikte `.github/workflows/publish.yml` siteyi derler ve yayınlar. GitHub'da bir kez **Settings → Pages → Source: GitHub Actions** seçilmelidir.
 
-Yazı tipleri (Petrona, Raleway) SIL Open Font License ile dağıtılır. Lisanslar `fonts/` içindedir.
+Yazı tipleri (Petrona, Raleway) ve ikon yazı tipi (Academicons) SIL Open Font License ile dağıtılır. Bilgiler `fonts/` içindedir.

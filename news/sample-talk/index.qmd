@@ -1,0 +1,10 @@
+---
+title: "Sample news: talk at a conference"
+description: "Two or three lines that say where the talk is, what it covers and where to find the slides."
+date: 2026-11-20
+categories: [talk, AI ethics]
+image: ../../images/news-bars.svg
+image-alt: ""
+---
+
+[The full text of the news item goes here.]
