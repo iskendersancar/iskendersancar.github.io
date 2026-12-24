@@ -8,14 +8,14 @@ Built with [Quarto](https://quarto.org). No R or Python code is needed. For a st
 
 | To change | Edit |
 |---|---|
-| Citation numbers (home and Research pages): ORCID iD | the `orcid:` line at the top of `_quarto.yml` |
+| Citation numbers (Research page): ORCID iD | the `orcid:` line at the top of `_quarto.yml` |
 | Home page: heading, affiliation, intro text, photo, icon links | `index.qmd` |
 | Publications (Research page) | `publications.yml` |
-| Intro and profile links on the Research page | `research.qmd` |
+| Intro on the Research page | `research.qmd` |
 | Projects | `projects.yml` |
 | Software section on the Projects page | `projects.qmd` |
 | News | `news/`, one folder per item with an `index.qmd` inside |
-| CV link (ETIS) | `_quarto.yml`, `index.qmd` and `research.qmd` |
+| CV link (ETIS) | `_quarto.yml` and `index.qmd` |
 | Menu and social links in the footer | `_quarto.yml` |
 | Colours and fonts | `theme.scss` |
 
@@ -43,6 +43,8 @@ Every change to `master` is built and published by `.github/workflows/publish.ym
 ## Colours
 
 ETAG purple `#6638B6`, dark blue `#06357A` and yellow `#FFE97E`. Source: [Brandfetch](https://brandfetch.com/etag.ee), not ETAG's own guidelines.
+
+Anything selected, active or pointed at turns orange, `#C94A00` (`$orange` in `theme.scss`).
 
 ## Licences
 

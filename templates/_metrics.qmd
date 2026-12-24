@@ -1,5 +1,5 @@
 ```{=html}
-<!-- Citation numbers: badges on the home page, a wide band on the Research page. They come from OpenAlex (openalex.org) each time the page opens. -->
+<!-- Citation numbers on the Research page. They come from OpenAlex (openalex.org) each time the page opens. -->
 <div class="metrics" data-orcid="{{< meta orcid >}}">
 <a><span>Citations</span><b data-k="cited_by_count">–</b></a>
 <a><span>h-index</span><b data-k="h_index">–</b></a>

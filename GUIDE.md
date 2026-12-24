@@ -23,7 +23,7 @@ Everything you push to `master` appears on the public site.
 
 ### Step 1. Your ORCID iD: `_quarto.yml`
 
-This one line, at the top of the file, fills in the citation numbers on both the home page and the Research page. They show dashes (–) until you fill it in.
+This one line, at the top of the file, fills in the citation numbers on the Research page. They show dashes (–) until you fill it in.
 
 ```yaml
 orcid: "0000-0000-0000-0000"
@@ -39,14 +39,12 @@ So the numbers follow OpenAlex without a push from you. They usually differ from
 
 If you still see dashes, OpenAlex has no profile linked to your ORCID iD yet. Check that your publications are listed on your public ORCID record. If a publication is missing or belongs to someone else, ask OpenAlex to correct your profile.
 
-### Step 2. Your profile links: three files
+### Step 2. Your profile links: two files
 
-GitHub and the CV are ready. The other links go to each service's general home page for now. Change the address in every file where it appears.
+GitHub and the CV are ready. The other links go to each service's general home page for now. Change the address in both files.
 
-| Profile | `index.qmd` (home page icons) | `_quarto.yml` (footer) | `research.qmd` |
-|---|---|---|---|
-| Bluesky, Substack, YouTube, Instagram, LinkedIn | yes | yes | no |
-| Google Scholar, ResearchGate, ORCID | yes | yes | yes |
+- `index.qmd`: the icons on the home page
+- `_quarto.yml`: the icons in the footer
 
 In `index.qmd`, change the `href:` line:
 
@@ -136,7 +134,7 @@ These two texts are drafts. Replace them with your own words.
 |---|---|
 | Home page heading and the affiliation line below it | `index.qmd`, `title:` and `subtitle:` |
 | Photo | `images/profile.jpg` |
-| CV address (ETIS) | `index.qmd`, `_quarto.yml`, `research.qmd` |
+| CV address (ETIS) | `index.qmd`, `_quarto.yml` |
 | Menu and footer | `_quarto.yml` |
 | Colours and fonts | `theme.scss` |
 

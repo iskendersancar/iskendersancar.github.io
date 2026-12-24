@@ -4,6 +4,8 @@
 $etag-purple: #6638B6;  // ETAG purple: footer, accents
 $etag-navy:   #06357A;  // ETAG dark blue: headings, links
 $etag-yellow: #FFE97E;  // ETAG yellow: the highlight on your name
+$orange:      #C94A00;  // Orange: anything selected, active or pointed at
+$orange-soft: #FFB36B;  // The same on the purple footer, lighter so it can be read
 $ink:         #333333;  // Text
 $grey:        #666666;
 $line:        #D5D0DE;
@@ -12,11 +14,11 @@ $primary: $etag-navy;
 $body-bg: #ffffff;
 $body-color: $ink;
 $link-color: $etag-navy;
-$link-hover-color: $etag-purple;
+$link-hover-color: $orange;
 $headings-color: $etag-navy;
 $navbar-bg: #ffffff;
 $navbar-fg: $etag-navy;
-$navbar-hl: $etag-purple;
+$navbar-hl: $orange;
 $footer-bg: $etag-purple;
 $footer-fg: #ffffff;
 $code-bg: #f5f2fa;
@@ -55,8 +57,8 @@ $line-height-base: 1.65;
 
 body { font-weight: 450; font-variant-numeric: lining-nums; }
 a { text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
-a:focus-visible { outline: 3px solid $etag-purple; outline-offset: 3px; }
-::selection { background: $etag-yellow; color: $etag-navy; }
+a:focus-visible, button:focus-visible { outline: 3px solid $orange; outline-offset: 3px; }
+::selection { background: $orange; color: #fff; }
 
 // Top menu
 .navbar { padding-block: 1.1rem; }
@@ -65,7 +67,7 @@ a:focus-visible { outline: 3px solid $etag-purple; outline-offset: 3px; }
 @media (min-width: 992px) { .navbar-container { width: min(1135px, 100% - 3rem); margin-inline: auto; } }
 .navbar-title { font-family: $headings-font-family; font-size: 1.3rem; font-weight: 600; }
 .navbar .nav-link { font-weight: 550; margin-left: 1.1rem; padding-inline: 0 !important; }
-.navbar .nav-link.active .menu-text { box-shadow: 0 2px 0 $etag-purple; padding-bottom: 3px; }
+.navbar .nav-link.active .menu-text { box-shadow: 0 2px 0 $orange; padding-bottom: 3px; }
 
 // Page titles
 #title-block-header { margin-block: 2.5rem 2.5rem; }
@@ -81,12 +83,13 @@ h3, .h3 { font-size: 1.3rem; }
   .nav-footer-left, .nav-footer-right { display: none; }
   .nav-footer-center { flex: 1 1 100%; margin: 0; }
   a, a:hover { color: #fff; }
-  a:focus-visible { outline-color: $etag-yellow; }
+  a:focus-visible { outline-color: $orange-soft; }
+  ::selection { background: $orange-soft; color: $etag-navy; }
 }
 .social { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem; font-size: 1.35rem; margin-bottom: 0.4rem;
   p { display: contents; }
   a { display: inline-flex; align-items: center; justify-content: center; width: 2.6rem; height: 2.6rem; text-decoration: none; }
-  a:hover { color: $etag-yellow !important; }
+  a:hover { color: $orange-soft !important; }
 }
 
 .made, .made p { display: flex; align-items: center; justify-content: center; gap: 0.45rem; margin: 0;
@@ -104,7 +107,7 @@ h3, .h3 { font-size: 1.3rem; }
   .about-entity { display: flex; align-items: center; justify-content: space-between; gap: 4rem; }
   .entity-contents { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
   #title-block-header { margin: 0 0 1.4rem !important; }
-  #title-block-header .title { font-size: 3rem; white-space: nowrap; }
+  #title-block-header .title { font-size: min(3rem, 4.3vw); white-space: nowrap; }
   #title-block-header .subtitle { font-size: 1.05rem; text-wrap: balance; @media (min-width: 1200px) { white-space: nowrap; } }
   .subtitle a, .subtitle a:hover { color: inherit; font-weight: inherit; text-decoration: none; }   // Links look like plain text on purpose
   .about-contents { font-size: 1.12rem; max-width: 34rem; margin: 0; }
@@ -113,28 +116,20 @@ h3, .h3 { font-size: 1.3rem; }
     display: inline-flex; align-items: center; justify-content: center; width: 2.7rem; height: 2.7rem; padding: 0;
     border: 0; border-radius: 4px; background: $etag-purple; color: #fff; font-size: 1.25rem; text-decoration: none;
   }
-  .about-entity .about-links .about-link:hover { background: $etag-navy; color: #fff; }
+  .about-entity .about-links .about-link:hover { background: $orange; color: #fff; }
   .about-image { width: 24rem !important; height: 24rem !important; max-width: 42%; object-fit: contain; aspect-ratio: 1; margin: 0; }
 }
 
-// Citation badges
+// Citation numbers on the Research page
 .metrics {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 1.3rem 0 0.4rem;
-  a { display: inline-flex; border: 1px solid $etag-purple; border-radius: 4px; overflow: hidden; font-size: 0.88rem; line-height: 1.9; text-decoration: none; }
-  span { padding: 0 0.6rem; color: $etag-purple; font-weight: 600; }
-  b { padding: 0 0.6rem; background: $etag-purple; color: #fff; }
-  small { color: $grey; }
-  small a, small a:hover { display: inline; font-weight: inherit; line-height: inherit; border: 0; color: inherit; font-size: inherit; }   // Links look like plain text on purpose
-}
-
-// The same numbers as a wide band on the Research page
-.impact .metrics {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 2rem 0 2.5rem;
-  > a, > p > a { flex-direction: column-reverse; padding: 0.4rem 1.2rem; border: 0; border-left: 2px solid $etag-purple; border-radius: 0; line-height: 1.3; }
+  display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 2.5rem;
   > p { display: contents; }
-  span { padding: 0; color: $grey; font-weight: 500; }
-  b { padding: 0; background: none; color: $etag-purple; font-family: $headings-font-family; font-size: 2.4rem; line-height: 1.1; }
-  small { grid-column: 1 / -1; margin-top: 0.9rem; }
+  > a, > p > a { display: flex; flex-direction: column-reverse; padding: 0.4rem 1.2rem; border-left: 2px solid $etag-purple; line-height: 1.3; text-decoration: none; }
+  span { color: $grey; font-size: 0.88rem; font-weight: 500; }
+  b { color: $etag-purple; font-family: $headings-font-family; font-size: 2.4rem; line-height: 1.1; }
+  a[href]:hover b { color: $orange; }
+  small { grid-column: 1 / -1; margin-top: 0.9rem; color: $grey; }
+  small a, small a:hover { color: inherit; font-weight: inherit; text-decoration: none; }   // Links look like plain text on purpose
   @media (max-width: 575px) { grid-template-columns: repeat(2, 1fr); row-gap: 1.2rem; }
 }
 
@@ -146,7 +141,7 @@ h3, .h3 { font-size: 1.3rem; }
     border: 1px solid $etag-purple; border-radius: 4px; background: #fff;
     color: $etag-purple; font: inherit; font-size: 0.88rem; font-weight: 600; text-decoration: none;
   }
-  a:hover, button:hover { background: $etag-purple; color: #fff; }
+  a:hover, button:hover { background: $orange; border-color: $orange; color: #fff; }
 }
 
 // Publication list
@@ -160,17 +155,18 @@ h3, .h3 { font-size: 1.3rem; }
 .cite::backdrop { background: rgba(6, 53, 122, 0.35); }
 mark { background: linear-gradient(transparent 55%, $etag-yellow 55%); color: inherit; padding: 0; }
 .more { font-weight: 600; }
-.profiles p { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 0 0 3rem; font-weight: 600; }
 
 // Table of contents and categories
 #TOC a, .quarto-listing-category .category { color: $grey !important; border-left: 2px solid $line; }
-#TOC a.active, .quarto-listing-category .category.active { color: $etag-purple !important; border-left-color: $etag-purple !important; }
+#TOC a.active, .quarto-listing-category .category.active,
+#TOC a:hover, .quarto-listing-category .category:hover { color: $orange !important; border-left-color: $orange !important; }
 .quarto-listing-category .category { padding: 0.2rem 0 0.2rem 0.75rem; cursor: pointer; }
 
 // News cards
 .quarto-listing-default .quarto-post {
   position: relative; border: 1px solid $line !important; border-radius: 4px; padding: 1.25rem 1.5rem !important; margin: 0 0 1.25rem;
-  &:hover { border-color: $etag-purple !important; }
+  &:hover { border-color: $orange !important; }
+  &:hover .listing-title a { color: $orange; }
   .listing-title { font-size: 1.35rem; margin: 0 0 0.4rem; }
   .listing-title a { color: $etag-navy; text-decoration: none; }
   .listing-title a::after { content: ""; position: absolute; inset: 0; }   // The whole card is clickable

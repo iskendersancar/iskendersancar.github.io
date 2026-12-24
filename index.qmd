@@ -53,8 +53,6 @@ listing:
 
 ::: {#intro}
 I work across meta-science, AI ethics, educational technology and the use of AI in research. I am interested in how research is done, checked and shared, and in what changes when AI becomes part of that work.
-
-{{< include templates/_metrics.qmd >}}
 :::
 
 ## Latest news
