@@ -25,14 +25,14 @@ Quarto ile yazıldı. R veya Python kodu gerekmez.
 
 1. [Git](https://git-scm.com/downloads) ve [Quarto](https://quarto.org/docs/get-started/) kur.
 2. RStudio: File → New Project → Version Control → Git. Adres: `https://github.com/iskendersancar/iskendersancar.github.io`
-3. Sağ üstteki Git sekmesinde dal adına tıkla ve `quarto-site` seç.
+3. Sağ üstteki Git sekmesinde dal adının `master` olduğunu kontrol et.
 
 Her çalışmada:
 
 1. **Pull**: GitHub'daki son hali bilgisayarına indirir.
 2. Dosyayı düzenle, kaydet. Terminal sekmesinde `quarto preview` ile sonucu gör.
 3. **Commit**: değiştirdiğin dosyaları işaretle, kısa bir not yaz.
-4. **Push**: değişikliği GitHub'a gönderir.
+4. **Push**: değişikliği GitHub'a gönderir. Site birkaç dakika içinde kendiliğinden güncellenir.
 
 ## Renkler
 
