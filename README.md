@@ -8,7 +8,7 @@ Built with [Quarto](https://quarto.org). No R or Python code is needed. For a st
 
 | To change | Edit |
 |---|---|
-| Citation badges: ORCID iD | the `orcid:` line in `index.qmd` |
+| Citation numbers (home and Research pages): ORCID iD | the `orcid:` line at the top of `_quarto.yml` |
 | Home page: heading, affiliation, intro text, photo, icon links | `index.qmd` |
 | Publications (Research page) | `publications.yml` |
 | Intro and profile links on the Research page | `research.qmd` |

@@ -1,4 +1,6 @@
 # The site's only settings file: menu, footer, theme.
+orcid: ""                 # Your ORCID iD (0000-0000-0000-0000). The citation numbers on the home and Research pages stay hidden while this is empty
+
 project:
   type: website
   output-dir: _site

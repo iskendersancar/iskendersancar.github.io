@@ -35,6 +35,10 @@ listing:                    # Publications come from publications.yml, so you do
 [View my full CV](https://www.etis.ee/CV/iskender/eng/) [Google Scholar](https://scholar.google.com/) [ORCID](https://orcid.org/) [ResearchGate](https://www.researchgate.net/)
 :::
 
+::: {.impact}
+{{< include templates/_metrics.qmd >}}
+:::
+
 ## Peer-reviewed journal articles
 
 ::: {#article}
