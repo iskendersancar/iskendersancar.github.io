@@ -34,7 +34,9 @@ website:
       <a href="https://www.researchgate.net/" aria-label="ResearchGate"><i class="ai ai-researchgate"></i></a>
       <a href="https://orcid.org/" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
       </div>
-      <div>Site made with <a href="https://quarto.org/">Quarto</a></div>
+      <div class="made">Made with
+      <a href="https://www.r-project.org/"><img src="/images/logo-r.svg" alt="R"></a> &amp;
+      <a href="https://quarto.org/"><img src="/images/logo-quarto.svg" alt="Quarto"></a></div>
 
 format:
   html:

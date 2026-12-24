@@ -89,6 +89,12 @@ h3, .h3 { font-size: 1.3rem; }
   a:hover { color: $etag-yellow !important; }
 }
 
+.made, .made p { display: flex; align-items: center; justify-content: center; gap: 0.45rem; margin: 0;
+  a { display: inline-flex; padding: 0.5rem 0.3rem; }
+  a:hover { opacity: 0.75; }
+  img { height: 1.5rem; width: auto; margin: 0; }
+}
+
 // Ana sayfa girişi
 .quarto-about-solana {
   padding-block: 2rem 1rem;

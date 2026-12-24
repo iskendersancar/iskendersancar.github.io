@@ -42,4 +42,4 @@ ETAG: mor `#6638B6`, koyu mavi `#06357A`, sarı `#FFE97E`. Kaynak: [Brandfetch](
 
 `master` dalına giren her değişiklikte `.github/workflows/publish.yml` siteyi derler ve yayınlar. GitHub'da bir kez **Settings → Pages → Source: GitHub Actions** seçilmelidir.
 
-Yazı tipleri (Petrona, Raleway) ve ikon yazı tipi (Academicons) SIL Open Font License ile dağıtılır. Bilgiler `fonts/` içindedir.
+Yazı tipleri (Petrona, Raleway) ve ikon yazı tipi (Academicons) SIL Open Font License ile dağıtılır. Bilgiler `fonts/` içindedir. R ve Quarto logoları Simple Icons setindendir (CC0).
