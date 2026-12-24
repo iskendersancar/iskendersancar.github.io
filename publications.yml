@@ -3,7 +3,6 @@
 #
 # type:      article | conference | review | working | commentary | chapter
 #            (sayfada hangi başlığın altına gireceğini belirler)
-# highlight: "yes" olanlar sayfanın üstündeki kartlarda da görünür
 # view, pdf, code: bağlantılar. Olmayanı sil, düğmesi görünmez.
 #
 # Aşağıdaki kayıtların hepsi ÖRNEKTİR, gerçek yayın değildir.
@@ -17,9 +16,6 @@
   view: "https://doi.org/"
   pdf: "https://osf.io/"
   code: "https://osf.io/"
-  highlight: "yes"
-  finding: "One or two sentences with the main finding of the paper, in plain words."
-  image: images/news-line.svg
 
 - type: article
   title: "Sample entry: title of a second article with a somewhat longer name that runs onto another line"
@@ -29,9 +25,6 @@
   number: "8, 101–120"
   view: "https://doi.org/"
   pdf: "https://osf.io/"
-  highlight: "yes"
-  finding: "One or two sentences with the main finding of this second paper."
-  image: images/news-bars.svg
 
 - type: conference
   title: "Sample entry: title of a conference paper"

@@ -12,7 +12,7 @@ Quarto ile yazıldı. R veya Python kodu gerekmez.
 | Projeler | `projects.yml` |
 | Projects sayfasındaki Software bölümü | `projects.qmd` |
 | Haberler | `news/` içinde her haber için bir klasör ve içinde `index.qmd` |
-| CV | `cv.qmd` |
+| CV | ETIS sayfasına gider. Adresi `_quarto.yml`, `index.qmd` ve `research.qmd` içinde |
 | Menü ve alt bardaki sosyal medya adresleri | `_quarto.yml` |
 | Renkler ve yazı tipleri | `theme.scss` |
 

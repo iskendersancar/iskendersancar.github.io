@@ -1,10 +1,10 @@
 ---
-title: "Iskender V. Sancar"
+title: "Iskender Volkan SANCAR"
 subtitle: "[Your position], [your institution]"   # DEĞİŞTİR
-pagetitle: "Iskender V. Sancar"
+pagetitle: "Iskender Volkan SANCAR"
 page-layout: full
-image: images/hero.svg      # Kendi fotoğrafını koymak için: images/profile.jpg
-image-alt: "Illustration of a funnel plot: simulated studies scatter around a central line, with the outliers in yellow"
+image: images/profile.jpg
+image-alt: "Black and white portrait of Iskender Volkan SANCAR, with a faint funnel plot and forest plot over it"
 about:
   template: solana          # Quarto'nun hazır şablonu: metin solda, görsel sağda
   id: intro
@@ -12,13 +12,22 @@ about:
   links:                    # href adreslerini kendi profillerinle DEĞİŞTİR
     - text: '<i class="ai ai-cv"></i>'
       aria-label: CV
-      href: cv.qmd
+      href: https://www.etis.ee/CV/iskender/eng/
     - text: '<i class="bi bi-github"></i>'
       aria-label: GitHub
       href: https://github.com/iskendersancar
     - text: '<i class="bi bi-bluesky"></i>'
       aria-label: Bluesky
       href: https://bsky.app/
+    - text: '<i class="bi bi-substack"></i>'
+      aria-label: Substack
+      href: https://substack.com/
+    - text: '<i class="bi bi-youtube"></i>'
+      aria-label: YouTube
+      href: https://www.youtube.com/
+    - text: '<i class="bi bi-instagram"></i>'
+      aria-label: Instagram
+      href: https://www.instagram.com/
     - text: '<i class="bi bi-linkedin"></i>'
       aria-label: LinkedIn
       href: https://www.linkedin.com/

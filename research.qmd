@@ -5,10 +5,6 @@ toc: true
 toc-location: left
 toc-title: Contents
 listing:                    # Yayınlar publications.yml dosyasından gelir, burayı değiştirmen gerekmez
-  - id: highlights
-    contents: publications.yml
-    template: templates/highlights.ejs
-    include: { highlight: "yes" }
   - id: article
     contents: publications.yml
     template: templates/publications.ejs
@@ -35,13 +31,8 @@ listing:                    # Yayınlar publications.yml dosyasından gelir, bur
     include: { type: "chapter" }
 ---
 
-## Highlights
-
-::: {#highlights}
-:::
-
 ::: {.profiles}
-[View my full CV](cv.qmd) [Google Scholar](https://scholar.google.com/) [ORCID](https://orcid.org/) [ResearchGate](https://www.researchgate.net/)
+[View my full CV](https://www.etis.ee/CV/iskender/eng/) [Google Scholar](https://scholar.google.com/) [ORCID](https://orcid.org/) [ResearchGate](https://www.researchgate.net/)
 :::
 
 ## Peer-reviewed journal articles
