@@ -1,0 +1,20 @@
+---
+title: "Research"
+subtitle: "How research is done, checked and shared, and where AI fits in."
+---
+
+## Meta-science
+
+[Two or three sentences: the question you study, why it matters, and one result or ongoing study.]
+
+## AI ethics and research integrity
+
+[Two or three sentences on this line of work.]
+
+## Educational technology
+
+[Two or three sentences on this line of work.]
+
+## Software
+
+**[research-skills](https://github.com/iskendersancar/claude-research-skills)** is a set of agent skills for open science, research integrity and responsible use of AI in research. It covers FAIR checks, citation verification, replication packages, preregistration, AI-use disclosure and pre-submission review.

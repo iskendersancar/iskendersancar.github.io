@@ -1,0 +1,33 @@
+# YAYIN LİSTEN. Yeni yayın eklemek için bir bloğu kopyala, doldur, kaydet.
+# selected: "yes"  -> ana sayfada da görünür
+# Aşağıdaki dört kayıt ÖRNEKTİR, gerçek yayın değildir. Hepsini kendi yayınlarınla değiştir.
+
+- title: "Sample entry: title of a journal article"
+  author: "Sancar, I. V., & Coauthor, A."
+  year: "2026"
+  venue: "Journal name, 12(3), 45–67"
+  selected: "yes"
+  doi: "https://doi.org/"
+  pdf: "https://osf.io/"
+
+- title: "Sample entry: title of a preprint with a somewhat longer name that runs onto a second line"
+  author: "Coauthor, B., Sancar, I. V., & Coauthor, C."
+  year: "2026"
+  venue: "Preprint server"
+  selected: "yes"
+  doi: "https://doi.org/"
+  data: "https://osf.io/"
+
+- title: "Sample entry: title of a book chapter"
+  author: "Sancar, I. V."
+  year: "2025"
+  venue: "In Book title, Publisher"
+  selected: "yes"
+  doi: "https://doi.org/"
+
+- title: "Sample entry: title of a conference paper"
+  author: "Coauthor, A., & Sancar, I. V."
+  year: "2024"
+  venue: "Conference proceedings"
+  selected: "no"
+  pdf: "https://osf.io/"

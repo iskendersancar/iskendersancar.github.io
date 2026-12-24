@@ -1,0 +1,5 @@
+---
+title: "Page not found"
+---
+
+The page may have moved. Start again from the [home page](/index.qmd).

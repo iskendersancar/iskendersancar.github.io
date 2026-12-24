@@ -1,0 +1,39 @@
+# Sitenin tek ayar dosyası: menü, alt bilgi, tema.
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Iskender V. Sancar"
+  description: "Research on meta-science, AI ethics and educational technology."
+  site-url: https://iskendersancar.github.io
+  favicon: images/favicon.svg
+  search: false
+  open-graph: true
+  navbar:                 # Üst menü. Yeni sayfa eklemek için buraya bir satır ekle.
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Notes
+        href: notes/index.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    left: "Iskender V. Sancar"
+    right:
+      - text: GitHub
+        href: https://github.com/iskendersancar
+      - text: ORCID
+        href: https://orcid.org/            # DEĞİŞTİR: kendi ORCID adresin
+      - text: Google Scholar
+        href: https://scholar.google.com/   # DEĞİŞTİR: kendi profil adresin
+
+format:
+  html:
+    theme: [default, theme.scss]   # Bütün görünüm theme.scss içinde
+    toc: false
+    html-math-method: plain       # Formül kullanacaksan bu satırı sil
+    anchor-sections: false
+    link-external-newwindow: true

@@ -1,0 +1,10 @@
+---
+title: "Publications"
+listing:
+  id: all
+  contents: publications.yml     # Listeyi bu dosyadan okur
+  template: publications.ejs     # Nasıl görüneceğini bu dosya belirler
+---
+
+::: {#all}
+:::

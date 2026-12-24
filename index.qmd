@@ -1,0 +1,48 @@
+---
+title: "Iskender V. Sancar"
+subtitle: "[Your position], [your institution]"   # DEĞİŞTİR
+pagetitle: "Iskender V. Sancar"
+page-layout: full
+image: images/hero.svg      # Kendi fotoğrafını koymak için: images/profile.jpg
+image-alt: "Illustration of a funnel plot: simulated studies scatter around a central line, with the outliers in yellow"
+about:
+  template: solana          # Quarto'nun hazır şablonu: metin solda, görsel sağda
+  id: intro
+  image-shape: round
+  links:
+    - text: GitHub
+      href: https://github.com/iskendersancar
+    - text: ORCID
+      href: https://orcid.org/            # DEĞİŞTİR
+    - text: Google Scholar
+      href: https://scholar.google.com/   # DEĞİŞTİR
+listing:
+  - id: selected
+    contents: publications.yml
+    template: publications.ejs
+    include:
+      selected: "yes"       # publications.yml içinde selected: "yes" olanlar
+  - id: latest
+    contents: "notes/*/index.qmd"
+    type: default
+    sort: "date desc"
+    max-items: 3
+    fields: [date, title, description]
+    date-format: "D MMMM YYYY"
+---
+
+::: {#intro}
+I work across meta-science, AI ethics, educational technology and the use of AI in research. I am interested in how research is done, checked and shared, and in what changes when AI becomes part of that work.
+:::
+
+## Selected publications
+
+::: {#selected}
+:::
+
+[All publications](publications.qmd){.more}
+
+## Notes
+
+::: {#latest}
+:::
