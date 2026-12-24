@@ -101,7 +101,9 @@ h3, .h3 { font-size: 1.3rem; }
   .about-entity { display: flex; align-items: center; justify-content: space-between; gap: 4rem; }
   .entity-contents { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
   #title-block-header { margin: 0 0 1.4rem !important; }
-  #title-block-header .title { font-size: 3.4rem; }
+  #title-block-header .title { font-size: 3rem; white-space: nowrap; }
+  #title-block-header .subtitle { font-size: 1.05rem; text-wrap: balance; @media (min-width: 1200px) { white-space: nowrap; } }
+  .subtitle a, .subtitle a:hover { color: inherit; font-weight: inherit; text-decoration: none; }   // Bağlantı olduğu belli olmasın
   .about-contents { font-size: 1.12rem; max-width: 34rem; margin: 0; }
   .about-links { order: 2; display: flex; flex-wrap: wrap; gap: 0.5rem !important; margin-top: 0.6rem; }
   .about-entity .about-links .about-link {
@@ -188,7 +190,7 @@ dd { margin-bottom: 0.8rem; p { margin: 0; } }
     .about-entity .about-links { flex-direction: row !important; justify-content: flex-start; }
     .about-entity .about-links .about-link { width: 2.7rem !important; flex: none; margin: 0; }
     .about-image { max-width: 100%; width: 17rem !important; height: 17rem !important; }
-    #title-block-header .title { font-size: 2.7rem; }
+    #title-block-header .title { font-size: min(2.7rem, 6.5vw); }
   }
 }
 

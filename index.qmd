@@ -1,6 +1,7 @@
 ---
-title: "Iskender Volkan SANCAR"
-subtitle: "Ph.D. | EdTech | MetaScience"
+title: "Ph.D. | EdTech | MetaScience"
+subtitle: |
+  \[Postdoctoral Researcher\] @ \{[Tartu Ülikool](https://ut.ee/en)\} + ([Centre for Educational Technology](https://haridus.ut.ee/en/node/142449))
 pagetitle: "Iskender Volkan SANCAR"
 page-layout: full
 orcid: ""                  # ORCID numaranı yaz (0000-0000-0000-0000). Boşken atıf rozetleri gizli kalır
