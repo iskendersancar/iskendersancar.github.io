@@ -3,8 +3,7 @@
 // COLOURS. All of the site's colours are here.
 $etag-purple: #6638B6;  // ETAG purple: footer, accents
 $etag-navy:   #06357A;  // ETAG dark blue: headings, links
-$etag-yellow: #FFE97E;  // ETAG yellow: the highlight on your name
-$orange:      #C94A00;  // Orange: anything selected, active or pointed at
+$orange:      #C94A00;  // Orange: your name in publications, and anything selected, active or pointed at
 $orange-soft: #FFB36B;  // The same on the purple footer, lighter so it can be read
 $ink:         #333333;  // Text
 $grey:        #666666;
@@ -153,7 +152,7 @@ h3, .h3 { font-size: 1.3rem; }
 .pub-n { color: $etag-purple; font-weight: 600; }
 .cite { max-width: min(34rem, 100vw - 2rem); padding: 1.4rem 1.6rem; border: 1px solid $etag-purple; border-radius: 4px; }
 .cite::backdrop { background: rgba(6, 53, 122, 0.35); }
-mark { background: linear-gradient(transparent 55%, $etag-yellow 55%); color: inherit; padding: 0; }
+mark { background: none; color: inherit; padding: 0; text-decoration: underline 0.16em $orange; text-underline-offset: 0.22em; }   // Your name in the publication list
 .more { font-weight: 600; }
 
 // Table of contents and categories

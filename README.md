@@ -42,9 +42,9 @@ Every change to `master` is built and published by `.github/workflows/publish.ym
 
 ## Colours
 
-ETAG purple `#6638B6`, dark blue `#06357A` and yellow `#FFE97E`. Source: [Brandfetch](https://brandfetch.com/etag.ee), not ETAG's own guidelines.
+ETAG purple `#6638B6`, dark blue `#06357A` and yellow `#FFE97E` (only in the news images). Source: [Brandfetch](https://brandfetch.com/etag.ee), not ETAG's own guidelines.
 
-Anything selected, active or pointed at turns orange, `#C94A00` (`$orange` in `theme.scss`).
+Your name in the publication list is underlined in orange, and anything selected, active or pointed at turns orange, `#C94A00` (`$orange` in `theme.scss`).
 
 ## Licences
 

@@ -79,7 +79,7 @@ The seven entries there are samples. Replace them all with your own.
 ```
 
 - `type` decides which heading the entry goes under: `article`, `conference`, `review`, `working`, `commentary` or `chapter`.
-- Always write your name as `Sancar, I. V.`, because the yellow highlight looks for exactly that.
+- Always write your name as `Sancar, I. V.`, because the orange underline looks for exactly that.
 - Delete any of the `number`, `view`, `pdf` and `code` lines you don't need.
 - Entries appear in the order they have in the file, so put the newest first.
 - If you have nothing of a certain type, open `research.qmd` and delete that heading and the two lines below it that start with `:::`. Near the top of the same file, also delete the four lines for that type, starting with `- id:`.
