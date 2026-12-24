@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "I study how research is done, checked and shared, and what changes when AI becomes part of that work. My work spans meta-science, AI ethics, educational technology and the use of AI in research."
+description: "I work across AI ethics, educational technology and the use of AI in research. I am interested in how research is conducted, checked, shared and evaluated. From a meta-scientific perspective, I focus on how AI changes academia and how it can improve the way we do science."
 toc: true
 toc-location: left
 toc-title: Contents

@@ -52,7 +52,7 @@ listing:
 ---
 
 ::: {#intro}
-I work across AI ethics, educational technology and the use of AI in research. I am interested in how research is conducted, checked, shared and evaluated. From a meta-scientific perspective, I focus on how AI changes academia and how it can improve the way we do science.
+I observe... I read... I think... I learn... I share... I teach...
 :::
 
 ## Latest news
