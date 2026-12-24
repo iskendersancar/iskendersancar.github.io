@@ -3,7 +3,11 @@
 #
 # type:      article | conference | review | working | commentary | chapter
 #            (decides which heading the entry goes under)
-# view, pdf, code: links. Delete the ones you don't have and their button disappears.
+# doi:       the DOI only, such as 10.1234/abcd. It adds the DOI link and the citation badge.
+# summary:   one sentence in italics under the entry
+# view, pdf, code, rg (ResearchGate), scholar, page (your own summary page): links, one button each
+#
+# Delete the lines you don't have, and they disappear from the page.
 #
 # All entries below are SAMPLES, not real publications.
 
@@ -13,9 +17,13 @@
   year: "2026"
   venue: "Journal name"
   number: "12(3), 45–67"
+  doi: "10.0000/sample-1"
+  summary: "Sample summary: the main finding of the paper in one short sentence."
   view: "https://doi.org/"
   pdf: "https://osf.io/"
   code: "https://osf.io/"
+  rg: "https://www.researchgate.net/"
+  scholar: "https://scholar.google.com/"
 
 - type: article
   title: "Sample entry: title of a second article with a somewhat longer name that runs onto another line"
@@ -23,6 +31,8 @@
   year: "2025"
   venue: "Journal name"
   number: "8, 101–120"
+  doi: "10.0000/sample-2"
+  summary: "Sample summary: what the paper adds and why it matters."
   view: "https://doi.org/"
   pdf: "https://osf.io/"
 

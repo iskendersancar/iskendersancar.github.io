@@ -73,14 +73,22 @@ The seven entries there are samples. Replace them all with your own.
   year: "2026"
   venue: "Journal name"
   number: "12(3), 45–67"
+  doi: "10.1234/abcd"
+  summary: "The main finding in one short sentence."
   view: "https://doi.org/..."
   pdf: "https://..."
   code: "https://..."
+  rg: "https://www.researchgate.net/publication/..."
+  scholar: "https://scholar.google.com/..."
 ```
 
 - `type` decides which heading the entry goes under: `article`, `conference`, `review`, `working`, `commentary` or `chapter`.
 - Always write your name as `Sancar, I. V.`, because the orange underline looks for exactly that.
-- Delete any of the `number`, `view`, `pdf` and `code` lines you don't need.
+- `doi` is the DOI only, without `https://doi.org/`. It adds the DOI link and the round citation badge. The badge gets its number from OpenAlex each time the page opens, and shows a dash (–) if OpenAlex doesn't know the DOI.
+- `summary` is the sentence in italics under the entry.
+- `view`, `pdf`, `code`, `rg` (ResearchGate) and `scholar` each add a button. `page` adds a Summary button that links to a page of your own about the paper.
+- The Cite button builds the APA and BibTeX versions from these lines by itself.
+- Only `type`, `title`, `author`, `year` and `venue` are required. Delete any other line you don't need.
 - Entries appear in the order they have in the file, so put the newest first.
 - If you have nothing of a certain type, open `research.qmd` and delete that heading and the two lines below it that start with `:::`. Near the top of the same file, also delete the four lines for that type, starting with `- id:`.
 

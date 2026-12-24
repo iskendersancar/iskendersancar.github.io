@@ -1,20 +1,38 @@
 ```{=html}
 <%
-// Turns the entries in publications.yml into a numbered list. Your name is underlined in orange.
+// Turns the entries in publications.yml into a numbered list, laid out like jhelvy.com/research.
+// Your name is underlined in orange. The citation badges are filled in by templates/_citations.qmd.
 const me = "Sancar, I. V.";
-const links = [["view", "View", "box-arrow-up-right"], ["pdf", "PDF", "file-earmark-pdf"], ["code", "Code & Data", "github"]];
+const links = [["page", "Summary", "bi bi-box-arrow-up-right"], ["view", "View", "bi bi-box-arrow-up-right"], ["pdf", "PDF", "bi bi-file-earmark-pdf"], ["code", "Code & Data", "bi bi-github"], ["rg", "RG", "ai ai-researchgate"], ["scholar", "Scholar", "ai ai-google-scholar"]];
+const bibTypes = { article: ["article", "journal"], conference: ["inproceedings", "booktitle"], chapter: ["incollection", "booktitle"] };
+
+// "Sancar, I. V., & Surname, A." becomes "Sancar, I. V. and Surname, A."
+const bibtex = (p, doi) => {
+  const [kind, venue] = bibTypes[p.type] || ["misc", "howpublished"];
+  const [, volume, number, pages] = String(p.number || "").match(/^(\d+)(?:\(([^)]+)\))?(?:,\s*(.+))?$/) || [];
+  const fields = { title: "{" + p.title + "}", author: p.author.replace(/,?\s*&\s*/g, " and ").replace(/\.,\s+/g, ". and "), [venue]: p.venue.replace(/^In /, ""), volume, number, pages: pages && pages.replace("–", "--"), year: p.year, doi };
+  const key = p.author.split(",")[0].toLowerCase().replace(/[^a-z]/g, "") + p.year;
+  return "@" + kind + "{" + key + ",\n" + Object.entries(fields).filter(f => f[1]).map(([k, v]) => "  " + k + " = {" + v + "}").join(",\n") + "\n}";
+};
+
 items.forEach((p, i) => {
   const id = "cite-" + p.type + "-" + i;
+  const doi = String(p.doi || "").replace(/^https?:\/\/(dx\.)?doi\.org\//, "");
+  const number = p.number ? ", " + p.number : "";
+  const title = /[.?!]$/.test(p.title) ? p.title : p.title + ".";
 %>
 <div class="pub">
-<div class="pub-n"><%= i + 1 %></div>
-<div>
-<p><%= p.author.replace(me, "<mark>" + me + "</mark>") %> (<%= p.year %>). <strong><%= p.title %></strong>. <em><%= p.venue %></em><%= p.number ? ", " + p.number : "" %>.</p>
+<div class="pub-n"><%= i + 1 %>)</div>
+<p class="pub-text"><%= p.author.replace(me, "<mark>" + me + "</mark>") %> (<%= p.year %>) “<%= p.title %>” <em><%= p.venue %></em><%= number %>.<% if (doi) { %> DOI: <a href="https://doi.org/<%= doi %>"><%= doi %></a><% } %></p>
+<% if (doi) { %><a class="cited" data-doi="<%= doi %>"><b>–</b><span>Citations</span></a><% } %>
 <p class="buttons">
-<% for (const [key, label, icon] of links) { if (p[key]) { %><a href="<%= p[key] %>"><i class="bi bi-<%= icon %>"></i> <%= label %></a>
+<% for (const [key, label, icon] of links) { if (p[key]) { %><a href="<%= p[key] %>"><i class="<%= icon %>"></i> <%= label %></a>
 <% } } %><button type="button" popovertarget="<%= id %>"><i class="bi bi-quote"></i> Cite</button>
 </p>
-<div class="cite" id="<%= id %>" popover><%= p.author %> (<%= p.year %>). <%= p.title %>. <em><%= p.venue %></em><%= p.number ? ", " + p.number : "" %>.</div>
+<% if (p.summary) { %><p class="pub-summary"><%= p.summary %></p><% } %>
+<div class="cite" id="<%= id %>" popover>
+<div class="cite-row"><b>APA</b><div><%= p.author %> (<%= p.year %>). <%= title %> <em><%= p.venue %></em><%= number %>.<%= doi ? " https://doi.org/" + doi : "" %></div><button type="button">Copy</button></div>
+<div class="cite-row"><b>BibTeX</b><pre><%= bibtex(p, doi).replace(/\n/g, "&#10;") %></pre><button type="button">Copy</button></div>
 </div>
 </div>
 <% }); %>

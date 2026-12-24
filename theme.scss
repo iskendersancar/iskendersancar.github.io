@@ -134,24 +134,43 @@ h3, .h3 { font-size: 1.3rem; }
 
 // Buttons (View, PDF, Cite)
 .buttons {
-  display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.7rem 0 0 !important;
+  display: flex; flex-wrap: wrap; gap: 0.4rem;
   a, button {
-    display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.1rem; padding: 0.2rem 0.7rem;
-    border: 1px solid $etag-purple; border-radius: 4px; background: #fff;
-    color: $etag-purple; font: inherit; font-size: 0.88rem; font-weight: 600; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 0.35rem; min-height: 1.9rem; padding: 0.1rem 0.6rem;
+    border: 0; border-radius: 5px; background: $etag-purple; color: #fff; font: inherit; font-size: 0.86rem; font-weight: 600; text-decoration: none;
   }
-  a:hover, button:hover { background: $orange; border-color: $orange; color: #fff; }
+  a:hover, button:hover { background: $orange; color: #fff; }
 }
 
-// Publication list
+// Publication list: number, text, citation badge
 .quarto-listing-container-custom { margin-bottom: 0; }
 .pub {
-  display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); margin-bottom: 1.8rem;
-  p { margin: 0; }
+  display: grid; grid-template-columns: 2rem minmax(0, 1fr) 4.2rem; column-gap: 0.4rem; margin-bottom: 2.2rem;
+  > p { grid-column: 2; margin: 0; }
+  > .buttons { margin-top: 0.7rem; }
+  > .pub-summary { grid-column: 2; margin-top: 0.8rem; color: $grey; font-style: italic; text-align: center; text-wrap: balance; }
 }
 .pub-n { color: $etag-purple; font-weight: 600; }
-.cite { max-width: min(34rem, 100vw - 2rem); padding: 1.4rem 1.6rem; border: 1px solid $etag-purple; border-radius: 4px; }
+.cited {
+  grid-column: 3; grid-row: 1 / span 2; justify-self: end; text-align: center; text-decoration: none; color: $etag-purple;
+  b { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; margin: 0.2rem auto 0.25rem; border: 5px solid $etag-purple; border-radius: 50%; font-family: $headings-font-family; font-size: 1rem; font-weight: 600; line-height: 1; }
+  span { display: block; color: $grey; font-size: 0.72rem; font-weight: 500; line-height: 1.2; }
+  &[href]:hover b { border-color: $orange; color: $orange; }
+}
+
+// The window the Cite button opens
+.cite { width: min(40rem, 100vw - 2rem); padding: 0.6rem 1.4rem; border: 1px solid $etag-purple; border-radius: 4px; }
 .cite::backdrop { background: rgba(6, 53, 122, 0.35); }
+.cite-row {
+  display: grid; grid-template-columns: 4rem minmax(0, 1fr) auto; gap: 0.8rem; align-items: start; padding: 0.9rem 0;
+  & + & { border-top: 1px solid $line; }
+  > b { color: $grey; font-size: 0.82rem; }
+  > div { font-size: 0.92rem; line-height: 1.5; overflow-wrap: anywhere; }
+  pre { margin: 0; padding: 0.6rem 0.8rem; background: $code-bg; border-radius: 4px; font-size: 0.76rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+  button { border: 0; border-radius: 5px; padding: 0.15rem 0.7rem; background: $etag-purple; color: #fff; font: inherit; font-size: 0.82rem; font-weight: 600; }
+  button:hover { background: $orange; }
+  @media (max-width: 575px) { grid-template-columns: 1fr auto; > div, pre { grid-area: 2 / 1 / auto / -1; } }
+}
 mark { background: none; color: inherit; padding: 0; text-decoration: underline 0.16em $orange; text-underline-offset: 0.22em; }   // Your name in the publication list
 .more { font-weight: 600; }
 

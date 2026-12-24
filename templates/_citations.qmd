@@ -1,0 +1,20 @@
+```{=html}
+<!-- Citation badge of each publication. The counts come from OpenAlex (openalex.org) by DOI each time the page opens. -->
+<script>
+document.querySelectorAll(".cited").forEach(async badge => {
+  try {
+    const r = await fetch("https://api.openalex.org/works/doi:" + encodeURI(badge.dataset.doi) + "?select=id,cited_by_count");
+    if (!r.ok) return;
+    const w = await r.json();
+    badge.querySelector("b").textContent = w.cited_by_count.toLocaleString("en");
+    badge.href = w.id;
+  } catch { /* if no data arrives, the dash stays */ }
+});
+// The Copy buttons in the Cite window
+document.querySelectorAll(".cite-row button").forEach(button => button.addEventListener("click", async () => {
+  await navigator.clipboard.writeText(button.previousElementSibling.textContent.trim());
+  button.textContent = "Copied";
+  setTimeout(() => button.textContent = "Copy", 1600);
+}));
+</script>
+```

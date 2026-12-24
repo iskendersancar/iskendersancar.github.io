@@ -62,3 +62,5 @@ listing:                    # Publications come from publications.yml, so you do
 
 ::: {#chapter}
 :::
+
+{{< include templates/_citations.qmd >}}
