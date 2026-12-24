@@ -123,10 +123,8 @@ Put the picture in the same folder. The item appears on the News page and the ho
 
 ### Step 6. Review the texts
 
-These two texts are drafts. Replace them with your own words.
-
-- `index.qmd`: the intro on the home page (the paragraph under `::: {#intro}`).
-- `research.qmd`: the `description:` line at the top.
+- `index.qmd`: your intro on the home page is the paragraph under `::: {#intro}`.
+- `research.qmd`: the `description:` line at the top is still a draft. Replace it with your own words.
 
 ## Where things are
 
