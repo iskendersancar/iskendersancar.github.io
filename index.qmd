@@ -1,7 +1,7 @@
 ---
 title: "Ph.D. | EdTech | MetaScience"
 subtitle: |
-  \[Postdoctoral Researcher\] [at]{.at} \{[Tartu Ülikool](https://ut.ee/en)\} + ([Centre for Educational Technology](https://haridus.ut.ee/en/node/142449))
+  \[Postdoctoral Researcher\] %[at]{.at}% \{[Tartu Ülikool](https://ut.ee/en)\} + ([Centre for Educational Technology](https://haridus.ut.ee/en/node/142449))
 pagetitle: "Iskender Volkan SANCAR"
 page-layout: full
 image: images/profile.jpg

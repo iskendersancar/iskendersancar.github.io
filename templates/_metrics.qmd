@@ -1,6 +1,6 @@
 ```{=html}
 <!-- Citation numbers: badges on the home page, a wide band on the Research page. They come from OpenAlex (openalex.org) each time the page opens. -->
-<div class="metrics" data-orcid="{{< meta orcid >}}" hidden>
+<div class="metrics" data-orcid="{{< meta orcid >}}">
 <a><span>Citations</span><b data-k="cited_by_count">–</b></a>
 <a><span>h-index</span><b data-k="h_index">–</b></a>
 <a><span>i10-index</span><b data-k="i10_index">–</b></a>
@@ -17,8 +17,7 @@
     const a = await r.json(), v = { ...a, ...a.summary_stats };
     box.querySelectorAll("b").forEach(b => b.textContent = (v[b.dataset.k] ?? 0).toLocaleString("en"));
     box.querySelectorAll(":scope > a, p > a").forEach(l => l.href = a.id);
-    box.hidden = false;
-  } catch { /* if no data arrives, the badges stay hidden */ }
+  } catch { /* if no data arrives, the dashes stay */ }
 })();
 </script>
 ```

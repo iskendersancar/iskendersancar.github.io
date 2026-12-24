@@ -23,7 +23,7 @@ Everything you push to `master` appears on the public site.
 
 ### Step 1. Your ORCID iD: `_quarto.yml`
 
-This one line, at the top of the file, turns on the citation numbers on both the home page and the Research page. They stay hidden until it is filled in.
+This one line, at the top of the file, fills in the citation numbers on both the home page and the Research page. They show dashes (–) until you fill it in.
 
 ```yaml
 orcid: "0000-0000-0000-0000"
@@ -37,7 +37,7 @@ Keep the hyphens. You never type the numbers yourself:
 
 So the numbers follow OpenAlex without a push from you. They usually differ from Google Scholar, which counts different sources and has no official way for a website to read its numbers.
 
-If the numbers don't appear, OpenAlex has no profile linked to your ORCID iD yet. Check that your publications are listed on your public ORCID record. If a publication is missing or belongs to someone else, ask OpenAlex to correct your profile.
+If you still see dashes, OpenAlex has no profile linked to your ORCID iD yet. Check that your publications are listed on your public ORCID record. If a publication is missing or belongs to someone else, ask OpenAlex to correct your profile.
 
 ### Step 2. Your profile links: three files
 
